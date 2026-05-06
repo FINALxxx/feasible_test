@@ -1,0 +1,1475 @@
+
+Discarded input sections
+
+ .debug_line    0x00000000      0x29a /tmp/ccjVrrts.o
+ .debug_line_str
+                0x00000000       0x2b /tmp/ccjVrrts.o
+ .debug_info    0x00000000       0x25 /tmp/ccjVrrts.o
+ .debug_abbrev  0x00000000       0x14 /tmp/ccjVrrts.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccjVrrts.o
+ .debug_str     0x00000000       0x37 /tmp/ccjVrrts.o
+ .debug_info    0x00000000      0x446 /tmp/ccgmcdtl.o
+ .debug_abbrev  0x00000000      0x10d /tmp/ccgmcdtl.o
+ .debug_loclists
+                0x00000000      0x66a /tmp/ccgmcdtl.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccgmcdtl.o
+ .debug_line    0x00000000      0x514 /tmp/ccgmcdtl.o
+ .debug_str     0x00000000      0x162 /tmp/ccgmcdtl.o
+ .debug_line_str
+                0x00000000       0xa6 /tmp/ccgmcdtl.o
+ .debug_frame   0x00000000       0xb0 /tmp/ccgmcdtl.o
+ .debug_info    0x00000000      0x1fa /tmp/ccAXSoj1.o
+ .debug_abbrev  0x00000000      0x11a /tmp/ccAXSoj1.o
+ .debug_loclists
+                0x00000000       0x3b /tmp/ccAXSoj1.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccAXSoj1.o
+ .debug_line    0x00000000      0x28f /tmp/ccAXSoj1.o
+ .debug_str     0x00000000      0x1ea /tmp/ccAXSoj1.o
+ .debug_line_str
+                0x00000000       0xbf /tmp/ccAXSoj1.o
+ .debug_frame   0x00000000       0x98 /tmp/ccAXSoj1.o
+ .debug_info    0x00000000      0x203 /tmp/cclhgJgj.o
+ .debug_abbrev  0x00000000       0xf5 /tmp/cclhgJgj.o
+ .debug_loclists
+                0x00000000       0x7a /tmp/cclhgJgj.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cclhgJgj.o
+ .debug_line    0x00000000      0x1a3 /tmp/cclhgJgj.o
+ .debug_str     0x00000000      0x189 /tmp/cclhgJgj.o
+ .debug_line_str
+                0x00000000       0xb3 /tmp/cclhgJgj.o
+ .debug_frame   0x00000000       0x50 /tmp/cclhgJgj.o
+ .debug_info    0x00000000      0x234 /tmp/ccmCJkdI.o
+ .debug_abbrev  0x00000000       0xb6 /tmp/ccmCJkdI.o
+ .debug_loclists
+                0x00000000      0x129 /tmp/ccmCJkdI.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccmCJkdI.o
+ .debug_line    0x00000000      0x29a /tmp/ccmCJkdI.o
+ .debug_str     0x00000000      0x149 /tmp/ccmCJkdI.o
+ .debug_line_str
+                0x00000000       0xa8 /tmp/ccmCJkdI.o
+ .debug_frame   0x00000000       0x70 /tmp/ccmCJkdI.o
+ .debug_info    0x00000000       0x80 /tmp/ccjZhjer.o
+ .debug_abbrev  0x00000000       0x6c /tmp/ccjZhjer.o
+ .debug_loclists
+                0x00000000       0x41 /tmp/ccjZhjer.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccjZhjer.o
+ .debug_line    0x00000000       0xae /tmp/ccjZhjer.o
+ .debug_str     0x00000000       0x6f /tmp/ccjZhjer.o
+ .debug_line_str
+                0x00000000       0x3d /tmp/ccjZhjer.o
+ .debug_frame   0x00000000       0x20 /tmp/ccjZhjer.o
+ .debug_info    0x00000000      0x115 /tmp/ccvJj0Kg.o
+ .debug_abbrev  0x00000000       0xd3 /tmp/ccvJj0Kg.o
+ .debug_loclists
+                0x00000000       0x7d /tmp/ccvJj0Kg.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccvJj0Kg.o
+ .debug_line    0x00000000       0xfe /tmp/ccvJj0Kg.o
+ .debug_str     0x00000000      0x10b /tmp/ccvJj0Kg.o
+ .debug_line_str
+                0x00000000       0xac /tmp/ccvJj0Kg.o
+ .debug_frame   0x00000000       0x20 /tmp/ccvJj0Kg.o
+ .debug_info    0x00000000      0x9b1 /tmp/ccUNMndb.o
+ .debug_abbrev  0x00000000      0x26f /tmp/ccUNMndb.o
+ .debug_loclists
+                0x00000000      0xf10 /tmp/ccUNMndb.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccUNMndb.o
+ .debug_rnglists
+                0x00000000       0x68 /tmp/ccUNMndb.o
+ .debug_line    0x00000000     0x113b /tmp/ccUNMndb.o
+ .debug_str     0x00000000      0x1e1 /tmp/ccUNMndb.o
+ .debug_line_str
+                0x00000000       0xbc /tmp/ccUNMndb.o
+ .debug_frame   0x00000000      0x12c /tmp/ccUNMndb.o
+ .debug_info    0x00000000      0x11d /tmp/cckhNi3w.o
+ .debug_abbrev  0x00000000       0xec /tmp/cckhNi3w.o
+ .debug_loclists
+                0x00000000       0x23 /tmp/cckhNi3w.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cckhNi3w.o
+ .debug_rnglists
+                0x00000000       0x13 /tmp/cckhNi3w.o
+ .debug_line    0x00000000       0xe8 /tmp/cckhNi3w.o
+ .debug_str     0x00000000      0x128 /tmp/cckhNi3w.o
+ .debug_line_str
+                0x00000000       0xae /tmp/cckhNi3w.o
+ .debug_frame   0x00000000       0x40 /tmp/cckhNi3w.o
+ .debug_info    0x00000000     0x11e5 /tmp/ccf65Gjo.o
+ .debug_abbrev  0x00000000      0x1ac /tmp/ccf65Gjo.o
+ .debug_loclists
+                0x00000000     0x12b5 /tmp/ccf65Gjo.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccf65Gjo.o
+ .debug_rnglists
+                0x00000000       0x17 /tmp/ccf65Gjo.o
+ .debug_line    0x00000000      0x8fc /tmp/ccf65Gjo.o
+ .debug_str     0x00000000      0x325 /tmp/ccf65Gjo.o
+ .debug_line_str
+                0x00000000       0xb1 /tmp/ccf65Gjo.o
+ .debug_frame   0x00000000      0x2e0 /tmp/ccf65Gjo.o
+ .debug_info    0x00000000      0x52f /tmp/ccyeXxjd.o
+ .debug_abbrev  0x00000000      0x229 /tmp/ccyeXxjd.o
+ .debug_loclists
+                0x00000000      0x345 /tmp/ccyeXxjd.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccyeXxjd.o
+ .debug_rnglists
+                0x00000000       0x5f /tmp/ccyeXxjd.o
+ .debug_line    0x00000000      0x67e /tmp/ccyeXxjd.o
+ .debug_str     0x00000000      0x29c /tmp/ccyeXxjd.o
+ .debug_line_str
+                0x00000000       0xb3 /tmp/ccyeXxjd.o
+ .debug_frame   0x00000000       0xc8 /tmp/ccyeXxjd.o
+ .debug_info    0x00000000      0x31d /tmp/ccDU37oh.o
+ .debug_abbrev  0x00000000      0x199 /tmp/ccDU37oh.o
+ .debug_loclists
+                0x00000000      0x119 /tmp/ccDU37oh.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccDU37oh.o
+ .debug_line    0x00000000      0x246 /tmp/ccDU37oh.o
+ .debug_str     0x00000000      0x1f9 /tmp/ccDU37oh.o
+ .debug_line_str
+                0x00000000       0xbe /tmp/ccDU37oh.o
+ .debug_frame   0x00000000       0x90 /tmp/ccDU37oh.o
+ .debug_info    0x00000000      0x130 /tmp/ccWMfynC.o
+ .debug_abbrev  0x00000000       0xda /tmp/ccWMfynC.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccWMfynC.o
+ .debug_rnglists
+                0x00000000       0x13 /tmp/ccWMfynC.o
+ .debug_line    0x00000000       0xc8 /tmp/ccWMfynC.o
+ .debug_str     0x00000000      0x150 /tmp/ccWMfynC.o
+ .debug_line_str
+                0x00000000       0xff /tmp/ccWMfynC.o
+ .debug_frame   0x00000000       0x28 /tmp/ccWMfynC.o
+ .debug_info    0x00000000      0x6fe /tmp/ccOdRWJZ.o
+ .debug_abbrev  0x00000000      0x29b /tmp/ccOdRWJZ.o
+ .debug_loclists
+                0x00000000      0x1ac /tmp/ccOdRWJZ.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccOdRWJZ.o
+ .debug_rnglists
+                0x00000000       0x17 /tmp/ccOdRWJZ.o
+ .debug_line    0x00000000      0x323 /tmp/ccOdRWJZ.o
+ .debug_str     0x00000000      0x404 /tmp/ccOdRWJZ.o
+ .debug_line_str
+                0x00000000      0x132 /tmp/ccOdRWJZ.o
+ .debug_frame   0x00000000       0xb8 /tmp/ccOdRWJZ.o
+ .debug_info    0x00000000     0x1ffe /tmp/ccPTnw4J.o
+ .debug_abbrev  0x00000000      0x558 /tmp/ccPTnw4J.o
+ .debug_loclists
+                0x00000000     0x168e /tmp/ccPTnw4J.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccPTnw4J.o
+ .debug_rnglists
+                0x00000000       0xac /tmp/ccPTnw4J.o
+ .debug_line    0x00000000     0x1a55 /tmp/ccPTnw4J.o
+ .debug_str     0x00000000      0x67c /tmp/ccPTnw4J.o
+ .debug_line_str
+                0x00000000      0x107 /tmp/ccPTnw4J.o
+ .debug_frame   0x00000000      0x2d8 /tmp/ccPTnw4J.o
+ .debug_info    0x00000000      0xc61 /tmp/cccGjoKF.o
+ .debug_abbrev  0x00000000      0x319 /tmp/cccGjoKF.o
+ .debug_loclists
+                0x00000000      0x56a /tmp/cccGjoKF.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cccGjoKF.o
+ .debug_rnglists
+                0x00000000       0x46 /tmp/cccGjoKF.o
+ .debug_line    0x00000000      0xa8d /tmp/cccGjoKF.o
+ .debug_str     0x00000000      0x40f /tmp/cccGjoKF.o
+ .debug_line_str
+                0x00000000      0x100 /tmp/cccGjoKF.o
+ .debug_frame   0x00000000       0x80 /tmp/cccGjoKF.o
+ .debug_info    0x00000000      0xc24 /tmp/cclC2roO.o
+ .debug_abbrev  0x00000000      0x38f /tmp/cclC2roO.o
+ .debug_loclists
+                0x00000000      0x7bc /tmp/cclC2roO.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cclC2roO.o
+ .debug_rnglists
+                0x00000000       0xc2 /tmp/cclC2roO.o
+ .debug_line    0x00000000      0x938 /tmp/cclC2roO.o
+ .debug_str     0x00000000      0x4be /tmp/cclC2roO.o
+ .debug_line_str
+                0x00000000       0xfb /tmp/cclC2roO.o
+ .debug_frame   0x00000000      0x134 /tmp/cclC2roO.o
+ .debug_info    0x00000000      0xce6 /tmp/ccyCfkWI.o
+ .debug_abbrev  0x00000000      0x2a0 /tmp/ccyCfkWI.o
+ .debug_loclists
+                0x00000000      0x322 /tmp/ccyCfkWI.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccyCfkWI.o
+ .debug_rnglists
+                0x00000000       0x2c /tmp/ccyCfkWI.o
+ .debug_line    0x00000000      0x5c0 /tmp/ccyCfkWI.o
+ .debug_str     0x00000000      0x4c9 /tmp/ccyCfkWI.o
+ .debug_line_str
+                0x00000000      0x121 /tmp/ccyCfkWI.o
+ .debug_frame   0x00000000      0x158 /tmp/ccyCfkWI.o
+ .debug_info    0x00000000      0x84a /tmp/ccCpn2YM.o
+ .debug_abbrev  0x00000000      0x249 /tmp/ccCpn2YM.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccCpn2YM.o
+ .debug_line    0x00000000      0x180 /tmp/ccCpn2YM.o
+ .debug_str     0x00000000      0x41e /tmp/ccCpn2YM.o
+ .debug_line_str
+                0x00000000      0x14e /tmp/ccCpn2YM.o
+ .debug_frame   0x00000000       0x30 /tmp/ccCpn2YM.o
+ .debug_info    0x00000000      0x736 /tmp/ccureGKn.o
+ .debug_abbrev  0x00000000      0x21a /tmp/ccureGKn.o
+ .debug_loclists
+                0x00000000       0xb4 /tmp/ccureGKn.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccureGKn.o
+ .debug_line    0x00000000       0x95 /tmp/ccureGKn.o
+ .debug_str     0x00000000      0x476 /tmp/ccureGKn.o
+ .debug_line_str
+                0x00000000      0x11b /tmp/ccureGKn.o
+ .debug_frame   0x00000000       0x2c /tmp/ccureGKn.o
+ .debug_info    0x00000000     0x2d11 /tmp/ccZrTrzC.o
+ .debug_abbrev  0x00000000      0x5b7 /tmp/ccZrTrzC.o
+ .debug_loclists
+                0x00000000     0x1df7 /tmp/ccZrTrzC.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccZrTrzC.o
+ .debug_rnglists
+                0x00000000      0x2c0 /tmp/ccZrTrzC.o
+ .debug_line    0x00000000     0x347b /tmp/ccZrTrzC.o
+ .debug_str     0x00000000      0xa65 /tmp/ccZrTrzC.o
+ .debug_line_str
+                0x00000000      0x105 /tmp/ccZrTrzC.o
+ .debug_frame   0x00000000      0x810 /tmp/ccZrTrzC.o
+ .debug_info    0x00000000      0x6a7 /tmp/ccWOuGJi.o
+ .debug_abbrev  0x00000000      0x1f7 /tmp/ccWOuGJi.o
+ .debug_loclists
+                0x00000000       0xe7 /tmp/ccWOuGJi.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccWOuGJi.o
+ .debug_line    0x00000000      0x13f /tmp/ccWOuGJi.o
+ .debug_str     0x00000000      0x3bd /tmp/ccWOuGJi.o
+ .debug_line_str
+                0x00000000      0x117 /tmp/ccWOuGJi.o
+ .debug_frame   0x00000000       0x58 /tmp/ccWOuGJi.o
+ .debug_info    0x00000000      0x842 /tmp/cchgpn6f.o
+ .debug_abbrev  0x00000000      0x268 /tmp/cchgpn6f.o
+ .debug_loclists
+                0x00000000      0x154 /tmp/cchgpn6f.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cchgpn6f.o
+ .debug_line    0x00000000      0x26a /tmp/cchgpn6f.o
+ .debug_str     0x00000000      0x3d6 /tmp/cchgpn6f.o
+ .debug_line_str
+                0x00000000      0x107 /tmp/cchgpn6f.o
+ .debug_frame   0x00000000       0xb4 /tmp/cchgpn6f.o
+ .debug_info    0x00000000      0x3ef /tmp/ccsKatft.o
+ .debug_abbrev  0x00000000      0x161 /tmp/ccsKatft.o
+ .debug_loclists
+                0x00000000      0x469 /tmp/ccsKatft.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccsKatft.o
+ .debug_rnglists
+                0x00000000       0x16 /tmp/ccsKatft.o
+ .debug_line    0x00000000      0x5d4 /tmp/ccsKatft.o
+ .debug_str     0x00000000      0x16b /tmp/ccsKatft.o
+ .debug_line_str
+                0x00000000       0xbf /tmp/ccsKatft.o
+ .debug_frame   0x00000000       0x40 /tmp/ccsKatft.o
+ .debug_info    0x00000000       0x71 /tmp/ccNpGohw.o
+ .debug_abbrev  0x00000000       0x2c /tmp/ccNpGohw.o
+ .debug_aranges
+                0x00000000       0x18 /tmp/ccNpGohw.o
+ .debug_line    0x00000000       0x44 /tmp/ccNpGohw.o
+ .debug_str     0x00000000       0xe2 /tmp/ccNpGohw.o
+ .debug_line_str
+                0x00000000       0x4b /tmp/ccNpGohw.o
+ .debug_info    0x00000000      0x886 /tmp/ccyK3vtJ.o
+ .debug_abbrev  0x00000000      0x230 /tmp/ccyK3vtJ.o
+ .debug_loclists
+                0x00000000      0x36c /tmp/ccyK3vtJ.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccyK3vtJ.o
+ .debug_line    0x00000000      0x3c7 /tmp/ccyK3vtJ.o
+ .debug_str     0x00000000      0x407 /tmp/ccyK3vtJ.o
+ .debug_line_str
+                0x00000000      0x10e /tmp/ccyK3vtJ.o
+ .debug_frame   0x00000000       0xc8 /tmp/ccyK3vtJ.o
+ .debug_info    0x00000000     0x54ee /tmp/cchvsyCy.o
+ .debug_abbrev  0x00000000      0x458 /tmp/cchvsyCy.o
+ .debug_loclists
+                0x00000000     0x55b7 /tmp/cchvsyCy.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cchvsyCy.o
+ .debug_rnglists
+                0x00000000      0x30d /tmp/cchvsyCy.o
+ .debug_line    0x00000000     0x8fa6 /tmp/cchvsyCy.o
+ .debug_str     0x00000000      0x8bf /tmp/cchvsyCy.o
+ .debug_line_str
+                0x00000000       0xe5 /tmp/cchvsyCy.o
+ .debug_frame   0x00000000      0xa18 /tmp/cchvsyCy.o
+ .debug_info    0x00000000      0x534 /tmp/ccr8ioUm.o
+ .debug_abbrev  0x00000000      0x1f1 /tmp/ccr8ioUm.o
+ .debug_loclists
+                0x00000000       0x3c /tmp/ccr8ioUm.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccr8ioUm.o
+ .debug_rnglists
+                0x00000000       0x16 /tmp/ccr8ioUm.o
+ .debug_line    0x00000000      0x1ab /tmp/ccr8ioUm.o
+ .debug_str     0x00000000      0x377 /tmp/ccr8ioUm.o
+ .debug_line_str
+                0x00000000       0xd4 /tmp/ccr8ioUm.o
+ .debug_frame   0x00000000       0x48 /tmp/ccr8ioUm.o
+ .debug_info    0x00000000      0x5eb /tmp/cc7h59fK.o
+ .debug_abbrev  0x00000000      0x1dc /tmp/cc7h59fK.o
+ .debug_loclists
+                0x00000000       0xe4 /tmp/cc7h59fK.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cc7h59fK.o
+ .debug_rnglists
+                0x00000000       0x66 /tmp/cc7h59fK.o
+ .debug_line    0x00000000      0x30e /tmp/cc7h59fK.o
+ .debug_str     0x00000000      0x4dc /tmp/cc7h59fK.o
+ .debug_line_str
+                0x00000000       0xd7 /tmp/cc7h59fK.o
+ .debug_frame   0x00000000       0x9c /tmp/cc7h59fK.o
+ .debug_info    0x00000000     0x17ed /tmp/ccOAo1yX.o
+ .debug_abbrev  0x00000000      0x194 /tmp/ccOAo1yX.o
+ .debug_loclists
+                0x00000000      0xade /tmp/ccOAo1yX.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccOAo1yX.o
+ .debug_rnglists
+                0x00000000       0x2c /tmp/ccOAo1yX.o
+ .debug_line    0x00000000      0x944 /tmp/ccOAo1yX.o
+ .debug_str     0x00000000      0x4e2 /tmp/ccOAo1yX.o
+ .debug_line_str
+                0x00000000      0x116 /tmp/ccOAo1yX.o
+ .debug_frame   0x00000000      0x21c /tmp/ccOAo1yX.o
+ .debug_info    0x00000000      0x47e /tmp/ccerkdpV.o
+ .debug_abbrev  0x00000000      0x1e0 /tmp/ccerkdpV.o
+ .debug_loclists
+                0x00000000      0x298 /tmp/ccerkdpV.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccerkdpV.o
+ .debug_line    0x00000000      0x305 /tmp/ccerkdpV.o
+ .debug_str     0x00000000      0x268 /tmp/ccerkdpV.o
+ .debug_line_str
+                0x00000000      0x10f /tmp/ccerkdpV.o
+ .debug_frame   0x00000000       0x9c /tmp/ccerkdpV.o
+ .debug_info    0x00000000     0x19b9 /tmp/cclT20QM.o
+ .debug_abbrev  0x00000000      0x196 /tmp/cclT20QM.o
+ .debug_loclists
+                0x00000000      0xabe /tmp/cclT20QM.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cclT20QM.o
+ .debug_rnglists
+                0x00000000       0x22 /tmp/cclT20QM.o
+ .debug_line    0x00000000      0x898 /tmp/cclT20QM.o
+ .debug_str     0x00000000      0x4bf /tmp/cclT20QM.o
+ .debug_line_str
+                0x00000000      0x12a /tmp/cclT20QM.o
+ .debug_frame   0x00000000      0x200 /tmp/cclT20QM.o
+ .debug_info    0x00000000      0x8cc /tmp/ccqlVRy4.o
+ .debug_abbrev  0x00000000      0x233 /tmp/ccqlVRy4.o
+ .debug_loclists
+                0x00000000      0x471 /tmp/ccqlVRy4.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccqlVRy4.o
+ .debug_rnglists
+                0x00000000       0x3d /tmp/ccqlVRy4.o
+ .debug_line    0x00000000      0x853 /tmp/ccqlVRy4.o
+ .debug_str     0x00000000      0x327 /tmp/ccqlVRy4.o
+ .debug_line_str
+                0x00000000      0x10c /tmp/ccqlVRy4.o
+ .debug_frame   0x00000000      0x150 /tmp/ccqlVRy4.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x01000000         axrl!w
+RAM              0x30000000         0x00020000         axw!rl
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+
+.text           0x00000000    0x22820
+                0x00000000                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x00000000      0x1a8 /tmp/ccjVrrts.o
+ .text          0x000001a8      0x1ec /tmp/ccgmcdtl.o
+                0x000001a8                memcpy
+                0x000001cc                memset
+                0x000001e8                strlen
+                0x00000208                memcmp
+                0x00000238                strchr
+                0x00000254                strcmp
+                0x00000280                strncpy
+                0x000002e0                strcpy
+                0x000002fc                strncmp
+                0x00000334                memmove
+ .text          0x00000394      0x14c /tmp/ccAXSoj1.o
+                0x00000394                hal_hp_uart_init
+                0x000003cc                hal_hp_uart_config
+                0x00000424                hal_hp_uart_send
+                0x00000444                hal_hp_uart_putstr
+                0x00000478                hal_hp_uart_recv
+                0x0000049c                hal_hp_uart_recv_str
+ .text          0x000004e0       0xa0 /tmp/cclhgJgj.o
+                0x000004e0                pwm_hal_init
+                0x00000500                pwm_hal_set_compare
+                0x00000554                pwm_hal_enable
+                0x0000056c                pwm_hal_disable
+ .text          0x00000580      0x108 /tmp/ccmCJkdI.o
+                0x00000580                hal_delay_us
+                0x00000600                hal_delay_ms
+                0x0000060c                delay_ms
+                0x00000618                hal_delay_s
+                0x00000624                hal_sys_tick_init
+                0x00000660                hal_get_sys_tick
+ .text          0x00000688       0x28 /tmp/ccjZhjer.o
+                0x00000688                __mulsi3
+ .text          0x000006b0       0x48 /tmp/ccvJj0Kg.o
+                0x000006b0                __lshrdi3
+ .text          0x000006f8      0x8ec /tmp/ccUNMndb.o
+                0x00000900                vprintf
+                0x00000b50                vsnprintf
+                0x00000f74                snprintf
+                0x00000fa8                printf
+ .text          0x00000fe4       0x3c /tmp/cckhNi3w.o
+                0x00000fe4                hal_sys_uart_init
+                0x00000ff4                hal_sys_putchar
+                0x00001000                hal_sys_putstr
+ .text          0x00001020      0x910 /tmp/ccf65Gjo.o
+                0x00001034                hal_qspi_init
+                0x00001060                hal_qspi_deinit
+                0x00001084                hal_qspi_write_8
+                0x000010bc                hal_qspi_write_16
+                0x000010f4                hal_qspi_write_32
+                0x0000112c                hal_qspi_write_32x2
+                0x00001164                hal_qspi_write_32x8
+                0x000011f8                hal_qspi_write_32x16
+                0x000012a8                hal_qspi_write_32x32
+                0x00001400                hal_qspi_write_8_cs
+                0x00001444                hal_qspi_write_16_cs
+                0x00001488                hal_qspi_write_32_cs
+                0x000014cc                hal_qspi_write_32x2_cs
+                0x0000152c                hal_qspi_write_32x8_cs
+                0x000015c0                hal_qspi_write_32x16_cs
+                0x000016f4                hal_qspi_write_32x32_cs
+ .text          0x00001930      0x2dc /tmp/ccyeXxjd.o
+                0x0000198c                hal_i2c_init
+                0x000019b8                hal_i2c_deinit
+                0x000019d0                hal_i2c_write_nbyte
+                0x00001ad8                hal_i2c_read_nbyte
+ .text          0x00001c0c      0x110 /tmp/ccDU37oh.o
+                0x00001c0c                gpio_hal_input_enable
+                0x00001c28                gpio_hal_output_enable
+                0x00001c48                gpio_hal_set_level
+                0x00001c78                gpio_hal_get_level
+                0x00001cb4                gpio_hal_read_update
+                0x00001cc8                gpio_hal_write_update
+                0x00001cec                gpio_hal_set_fcfg
+                0x00001d04                gpio_hal_set_mux
+ .text          0x00001d1c        0x0 /tmp/ccWMfynC.o
+ .text          0x00001d1c      0x1b8 /tmp/ccOdRWJZ.o
+                0x00001db0                sfud_spi_port_init
+                0x00001e04                sfud_log_debug
+                0x00001e6c                sfud_log_info
+ .text          0x00001ed4     0x11d0 /tmp/ccPTnw4J.o
+                0x00001f34                sfud_get_device
+                0x00001f4c                sfud_get_device_num
+                0x00001f54                sfud_get_device_table
+                0x00001f60                sfud_read_status
+                0x00002078                sfud_read
+                0x000022c4                sfud_chip_erase
+                0x00002414                sfud_erase
+                0x00002838                sfud_write
+                0x00002abc                sfud_erase_write
+                0x00002b10                sfud_write_status
+                0x00002bf8                sfud_device_init
+                0x00003048                sfud_init
+ .text          0x000030a4      0x6d8 /tmp/cccGjoKF.o
+                0x00003194                sfud_read_sfdp
+                0x000036fc                sfud_sfdp_get_suitable_eraser
+ .text          0x0000377c      0x590 /tmp/cclC2roO.o
+                0x000037f0                shellExtParsePara
+                0x00003aa0                shellExtRun
+ .text          0x00003d0c      0x464 /tmp/ccyCfkWI.o
+                0x00003d0c                easy_print
+                0x00003d5c                create_shell_env_varible
+                0x00003dbc                shellRead
+                0x00003e0c                shellWrite
+                0x00003e60                getcwd
+                0x00003ef0                chdir
+                0x00003f7c                listdir
+                0x000040c0                createfile
+ .text          0x00004170       0xfc /tmp/ccCpn2YM.o
+                0x00004170                load_shell
+ .text          0x0000426c       0x20 /tmp/ccureGKn.o
+                0x0000426c                agencyshellRun
+ .text          0x0000428c     0x2010 /tmp/ccZrTrzC.o
+                0x000042e8                shellRemove
+                0x00004324                shellGetCurrent
+                0x00004354                shellWriteString
+                0x00004430                shellPrint
+                0x000044a4                shellCheckPermission
+                0x0000450c                shellToHex
+                0x000045cc                shellToDec
+                0x00004720                shellListItem
+                0x000048e0                shellListCommand
+                0x0000497c                shellListVar
+                0x00004a1c                shellListUser
+                0x00004abc                shellListKey
+                0x00004b68                shellListAll
+                0x00004b6c                shellDeleteCommandLine
+                0x00004bc0                shellClearCommandLine
+                0x00004c1c                shellInsertByte
+                0x00004dcc                shellDeleteByte
+                0x00004f1c                shellSplit
+                0x0000504c                shellSeekCommand
+                0x00005158                shellGetVarValue
+                0x000052fc                shellSetVarValue
+                0x000053dc                shellSetVar
+                0x00005498                shellSetUser
+                0x0000554c                shellInit
+                0x0000562c                shellRunCommand
+                0x00005778                shellNormalInput
+                0x00005788                shellExec
+                0x00005934                shellUp
+                0x000059f0                shellDown
+                0x00005a90                shellRight
+                0x00005abc                shellLeft
+                0x00005b00                shellTab
+                0x00005d64                shellBackspace
+                0x00005d6c                shellDelete
+                0x00005d74                shellEnter
+                0x00005d94                shellHelp
+                0x00005e80                shellHandler
+                0x00006040                shellTask
+                0x00006084                shellUsers
+                0x000060ac                shellCmds
+                0x000060d4                shellVars
+                0x000060fc                shellKeys
+                0x00006124                shellClear
+                0x00006154                shellRun
+                0x000061f8                shellExecute
+ .text          0x0000629c       0x84 /tmp/ccWOuGJi.o
+                0x0000629c                shellCompanionAdd
+                0x000062d8                shellCompanionDel
+                0x00006308                shellCompanionGet
+ .text          0x00006320      0x184 /tmp/cchgpn6f.o
+                0x00006320                shellCD
+                0x000063c8                shellLS
+                0x0000642c                shellTOUCH
+                0x00006488                shellFsInit
+ .text          0x000064a4      0x270 /tmp/ccsKatft.o
+                0x000064a4                ff_uni2oem
+                0x0000658c                ff_oem2uni
+                0x00006624                ff_wtoupper
+ .text          0x00006714        0x0 /tmp/ccNpGohw.o
+ .text          0x00006714      0x23c /tmp/ccyK3vtJ.o
+                0x00006714                disk_status
+                0x0000677c                disk_initialize
+                0x000067e8                disk_read
+                0x00006874                disk_write
+                0x00006900                disk_ioctl
+ .text          0x00006950     0x4ae0 /tmp/cchvsyCy.o
+                0x00008be4                f_mount
+                0x00008c74                f_open
+                0x00008f58                f_read
+                0x000091a4                f_write
+                0x00009520                f_sync
+                0x00009624                f_close
+                0x00009668                f_chdrive
+                0x000096a4                f_chdir
+                0x00009744                f_getcwd
+                0x00009964                f_lseek
+                0x00009b9c                f_opendir
+                0x00009c50                f_closedir
+                0x00009c80                f_readdir
+                0x00009d28                f_stat
+                0x00009dac                f_getfree
+                0x00009f54                f_truncate
+                0x0000a07c                f_unlink
+                0x0000a17c                f_mkdir
+                0x0000a364                f_rename
+                0x0000a4ec                f_mkfs
+                0x0000aea0                f_gets
+                0x0000af4c                f_putc
+                0x0000afa0                f_puts
+                0x0000b000                f_printf
+ .text          0x0000b430      0x134 /tmp/ccr8ioUm.o
+                0x0000b430                load_filesystem
+ .text          0x0000b564      0x184 /tmp/cc7h59fK.o
+                0x0000b564                MYSPI_Init
+                0x0000b5c8                MYSPI_Start
+                0x0000b5ec                MYSPI_Stop
+                0x0000b610                MYSPI_SwapByte
+ .text          0x0000b6e8      0xb50 /tmp/ccOAo1yX.o
+                0x0000b6e8                st7789_wr_data8
+                0x0000b730                st7789_wr_data16
+                0x0000b778                st7789_wr_data32
+                0x0000b7c0                st7789_wr_data32x2
+                0x0000b818                st7789_wr_data32x8
+                0x0000b8a8                st7789_wr_data32x16
+                0x0000b978                st7789_wr_data32x32
+                0x0000bac8                st7789_wr_cmd
+                0x0000bb10                st7789_init
+                0x0000be70                st7789_addr_set
+                0x0000bf94                st7789_fill
+                0x0000c0bc                st7789_fill_img
+ .text          0x0000c238      0x244 /tmp/ccerkdpV.o
+                0x0000c284                pcf8563_init
+                0x0000c288                pcf8563_write_info
+                0x0000c330                pcf8563_read_info
+ .text          0x0000c47c      0xbd8 /tmp/cclT20QM.o
+                0x0000c47c                st7735_wr_data8
+                0x0000c4c4                st7735_wr_data16
+                0x0000c50c                st7735_wr_data32
+                0x0000c554                st7735_wr_data32x2
+                0x0000c5ac                st7735_wr_data32x8
+                0x0000c63c                st7735_wr_data32x16
+                0x0000c70c                st7735_wr_data32x32
+                0x0000c85c                st7735_wr_cmd
+                0x0000c8a4                st7735_addr_set
+                0x0000c964                st7735_fill
+                0x0000ca98                st7735_init
+                0x0000cf00                st7735_fill_img
+ .text          0x0000d054      0x49c /tmp/ccqlVRy4.o
+                0x0000d080                sgp30_read_serial_id
+                0x0000d154                sgp30_read_feature_set
+                0x0000d1d8                sgp30_init_air_quality
+                0x0000d210                sgp30_measure_air_quality
+                0x0000d2cc                sgp30_get_baseline
+                0x0000d388                sgp30_set_baseline
+                0x0000d410                sgp30_set_humidity
+                0x0000d464                sgp30_measure_test
+ *(.text*)
+ .text.startup  0x0000d4f0       0x38 /tmp/ccWMfynC.o
+                0x0000d4f0                main
+ *(.rodata)
+ .rodata        0x0000d528       0xb0 /tmp/ccUNMndb.o
+ .rodata        0x0000d5d8      0x328 /tmp/ccPTnw4J.o
+ .rodata        0x0000d900       0x3e /tmp/cccGjoKF.o
+ *fill*         0x0000d93e        0x2 
+ .rodata        0x0000d940       0x20 /tmp/cclC2roO.o
+ .rodata        0x0000d960       0xdc /tmp/ccyCfkWI.o
+ .rodata        0x0000da3c      0x1e0 /tmp/ccureGKn.o
+                0x0000da3c                shellCommandList
+ .rodata        0x0000dc1c       0x30 /tmp/ccZrTrzC.o
+ .rodata        0x0000dc4c    0x1318e /tmp/ccsKatft.o
+ *fill*         0x00020dda        0x2 
+ .rodata        0x00020ddc       0x14 /tmp/ccyK3vtJ.o
+ .rodata        0x00020df0       0x3e /tmp/cchvsyCy.o
+ *fill*         0x00020e2e        0x2 
+ .rodata        0x00020e30       0x10 /tmp/ccr8ioUm.o
+ .rodata        0x00020e40      0x100 /tmp/ccqlVRy4.o
+ *(.rodata*)
+ .rodata.str1.4
+                0x00020f40     0x18d3 /tmp/ccUNMndb.o
+                                 0x2f (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccDU37oh.o
+                                 0x80 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccWMfynC.o
+                                 0x17 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccOdRWJZ.o
+                                 0x1b (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccPTnw4J.o
+                                0x5dd (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/cccGjoKF.o
+                                0x726 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/cclC2roO.o
+                                 0x5b (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccCpn2YM.o
+                                 0x87 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccureGKn.o
+                                0x1fb (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccZrTrzC.o
+                                0x5b6 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/cchgpn6f.o
+                                 0x1e (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccyK3vtJ.o
+                                 0x9e (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/cchvsyCy.o
+                                 0x84 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/ccr8ioUm.o
+                                0x100 (size before relaxing)
+ .rodata.str1.4
+                0x00022813        0x0 /tmp/cclT20QM.o
+                                 0x5f (size before relaxing)
+ *(.srodata)
+ *fill*         0x00022813        0x1 
+ .srodata       0x00022814        0x7 /tmp/cclC2roO.o
+ *fill*         0x0002281b        0x1 
+ .srodata       0x0002281c        0x2 /tmp/ccureGKn.o
+                0x0002281c                shellCommandCount
+ *(.srodata*)
+                0x00022820                        . = ALIGN (0x4)
+ *fill*         0x0002281e        0x2 
+                0x00022820                        _etext = .
+                0x00022820                        _sidata = _etext
+
+.rela.dyn       0x00022820        0x0
+ .rela.text     0x00022820        0x0 /tmp/ccjVrrts.o
+
+.data           0x30000000       0x78 load address 0x00022820
+                0x30000000                        . = ALIGN (0x4)
+                0x30000000                        _sdata = .
+                0x30000000                        _ram_start = .
+                0x30000000                        . = ALIGN (0x4)
+ *(.data)
+ .data          0x30000000        0x0 /tmp/ccjVrrts.o
+ .data          0x30000000        0x0 /tmp/ccgmcdtl.o
+ .data          0x30000000        0x0 /tmp/ccAXSoj1.o
+ .data          0x30000000        0x0 /tmp/cclhgJgj.o
+ .data          0x30000000        0x0 /tmp/ccmCJkdI.o
+ .data          0x30000000        0x0 /tmp/ccjZhjer.o
+ .data          0x30000000        0x0 /tmp/ccvJj0Kg.o
+ .data          0x30000000        0x0 /tmp/ccUNMndb.o
+ .data          0x30000000        0x0 /tmp/cckhNi3w.o
+ .data          0x30000000        0x0 /tmp/ccf65Gjo.o
+ .data          0x30000000        0x0 /tmp/ccyeXxjd.o
+ .data          0x30000000        0x0 /tmp/ccDU37oh.o
+ .data          0x30000000        0x0 /tmp/ccWMfynC.o
+ .data          0x30000000        0x0 /tmp/ccOdRWJZ.o
+ .data          0x30000000       0x74 /tmp/ccPTnw4J.o
+ .data          0x30000074        0x0 /tmp/cccGjoKF.o
+ .data          0x30000074        0x0 /tmp/cclC2roO.o
+ .data          0x30000074        0x0 /tmp/ccyCfkWI.o
+ .data          0x30000074        0x0 /tmp/ccCpn2YM.o
+ .data          0x30000074        0x0 /tmp/ccureGKn.o
+ .data          0x30000074        0x0 /tmp/ccZrTrzC.o
+ .data          0x30000074        0x0 /tmp/ccWOuGJi.o
+ .data          0x30000074        0x0 /tmp/cchgpn6f.o
+ .data          0x30000074        0x0 /tmp/ccsKatft.o
+ .data          0x30000074        0x0 /tmp/ccNpGohw.o
+ .data          0x30000074        0x0 /tmp/ccyK3vtJ.o
+ .data          0x30000074        0x0 /tmp/cchvsyCy.o
+ .data          0x30000074        0x0 /tmp/ccr8ioUm.o
+ .data          0x30000074        0x0 /tmp/cc7h59fK.o
+ .data          0x30000074        0x0 /tmp/ccOAo1yX.o
+ .data          0x30000074        0x0 /tmp/ccerkdpV.o
+ .data          0x30000074        0x0 /tmp/cclT20QM.o
+ .data          0x30000074        0x0 /tmp/ccqlVRy4.o
+ *(.data*)
+ *(.sdata)
+ .sdata         0x30000074        0x2 /tmp/ccZrTrzC.o
+                0x30000074                pairedChars
+ *(.sdata*)
+                0x30000078                        . = ALIGN (0x4)
+ *fill*         0x30000076        0x2 
+                0x30000078                        _edata = .
+
+.bss            0x30000078     0x2420 load address 0x00022898
+                0x30000078                        . = ALIGN (0x4)
+                0x30000078                        _sbss = .
+ *(.bss)
+ .bss           0x30000078        0x0 /tmp/ccjVrrts.o
+ .bss           0x30000078        0x0 /tmp/ccgmcdtl.o
+ .bss           0x30000078        0x0 /tmp/ccAXSoj1.o
+ .bss           0x30000078        0x0 /tmp/cclhgJgj.o
+ .bss           0x30000078        0x0 /tmp/ccmCJkdI.o
+ .bss           0x30000078        0x0 /tmp/ccjZhjer.o
+ .bss           0x30000078        0x0 /tmp/ccvJj0Kg.o
+ .bss           0x30000078        0x0 /tmp/ccUNMndb.o
+ .bss           0x30000078        0x0 /tmp/cckhNi3w.o
+ .bss           0x30000078        0x0 /tmp/ccf65Gjo.o
+ .bss           0x30000078        0x0 /tmp/ccyeXxjd.o
+ .bss           0x30000078        0x0 /tmp/ccDU37oh.o
+ .bss           0x30000078        0x0 /tmp/ccWMfynC.o
+ .bss           0x30000078        0x0 /tmp/ccOdRWJZ.o
+ .bss           0x30000078      0x105 /tmp/ccPTnw4J.o
+ .bss           0x3000017d        0x0 /tmp/cccGjoKF.o
+ .bss           0x3000017d        0x0 /tmp/cclC2roO.o
+ *fill*         0x3000017d        0x3 
+ .bss           0x30000180       0x80 /tmp/ccyCfkWI.o
+                0x30000180                envString
+ .bss           0x30000200        0x0 /tmp/ccCpn2YM.o
+ .bss           0x30000200        0x0 /tmp/ccureGKn.o
+ .bss           0x30000200       0x1d /tmp/ccZrTrzC.o
+ *fill*         0x3000021d        0x3 
+ .bss           0x30000220       0x18 /tmp/ccWOuGJi.o
+                0x30000220                shellfs
+ .bss           0x30000238        0x0 /tmp/cchgpn6f.o
+ .bss           0x30000238        0x0 /tmp/ccsKatft.o
+ .bss           0x30000238        0x0 /tmp/ccNpGohw.o
+ .bss           0x30000238        0x0 /tmp/ccyK3vtJ.o
+ .bss           0x30000238      0x200 /tmp/cchvsyCy.o
+ .bss           0x30000438     0x2038 /tmp/ccr8ioUm.o
+                0x30000438                work_buf
+                0x30001438                fs_Flash
+ .bss           0x30002470        0x0 /tmp/cc7h59fK.o
+ .bss           0x30002470        0x0 /tmp/ccOAo1yX.o
+ .bss           0x30002470        0x0 /tmp/ccerkdpV.o
+ .bss           0x30002470        0x0 /tmp/cclT20QM.o
+ .bss           0x30002470        0x0 /tmp/ccqlVRy4.o
+ *(.bss*)
+ *(.sbss)
+ .sbss          0x30002470        0xc /tmp/ccDU37oh.o
+ .sbss          0x3000247c        0xc /tmp/ccyCfkWI.o
+                0x3000247c                envFunc
+                0x30002480                envChar
+                0x30002482                envShort
+                0x30002484                envInt
+ .sbss          0x30002488        0x4 /tmp/ccyK3vtJ.o
+ .sbss          0x3000248c        0x8 /tmp/cchvsyCy.o
+ .sbss          0x30002494        0x4 /tmp/ccr8ioUm.o
+                0x30002494                res_Flash
+ *(.sbss*)
+ *(COMMON)
+                0x30002498                        . = ALIGN (0x4)
+                0x30002498                        _ebss = .
+
+.heap           0x30002498        0x0
+                0x30002498                        . = ALIGN (0x4)
+                0x30002498                        _heap_start = .
+
+.stack_dummy    0x30020000        0x0
+                0x30020000                        PROVIDE (_stack_point = .)
+LOAD /tmp/ccjVrrts.o
+LOAD /tmp/ccgmcdtl.o
+LOAD /tmp/ccAXSoj1.o
+LOAD /tmp/cclhgJgj.o
+LOAD /tmp/ccmCJkdI.o
+LOAD /tmp/ccjZhjer.o
+LOAD /tmp/ccvJj0Kg.o
+LOAD /tmp/ccUNMndb.o
+LOAD /tmp/cckhNi3w.o
+LOAD /tmp/ccf65Gjo.o
+LOAD /tmp/ccyeXxjd.o
+LOAD /tmp/ccDU37oh.o
+LOAD /tmp/ccWMfynC.o
+LOAD /tmp/ccOdRWJZ.o
+LOAD /tmp/ccPTnw4J.o
+LOAD /tmp/cccGjoKF.o
+LOAD /tmp/cclC2roO.o
+LOAD /tmp/ccyCfkWI.o
+LOAD /tmp/ccCpn2YM.o
+LOAD /tmp/ccureGKn.o
+LOAD /tmp/ccZrTrzC.o
+LOAD /tmp/ccWOuGJi.o
+LOAD /tmp/cchgpn6f.o
+LOAD /tmp/ccsKatft.o
+LOAD /tmp/ccNpGohw.o
+LOAD /tmp/ccyK3vtJ.o
+LOAD /tmp/cchvsyCy.o
+LOAD /tmp/ccr8ioUm.o
+LOAD /tmp/cc7h59fK.o
+LOAD /tmp/ccOAo1yX.o
+LOAD /tmp/ccerkdpV.o
+LOAD /tmp/cclT20QM.o
+LOAD /tmp/ccqlVRy4.o
+OUTPUT(build/retrosoc_fw elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x2a
+ .riscv.attributes
+                0x00000000       0x28 /tmp/ccjVrrts.o
+ .riscv.attributes
+                0x00000028       0x2a /tmp/ccgmcdtl.o
+ .riscv.attributes
+                0x00000052       0x2a /tmp/ccAXSoj1.o
+ .riscv.attributes
+                0x0000007c       0x2a /tmp/cclhgJgj.o
+ .riscv.attributes
+                0x000000a6       0x2a /tmp/ccmCJkdI.o
+ .riscv.attributes
+                0x000000d0       0x2a /tmp/ccjZhjer.o
+ .riscv.attributes
+                0x000000fa       0x2a /tmp/ccvJj0Kg.o
+ .riscv.attributes
+                0x00000124       0x2a /tmp/ccUNMndb.o
+ .riscv.attributes
+                0x0000014e       0x2a /tmp/cckhNi3w.o
+ .riscv.attributes
+                0x00000178       0x2a /tmp/ccf65Gjo.o
+ .riscv.attributes
+                0x000001a2       0x2a /tmp/ccyeXxjd.o
+ .riscv.attributes
+                0x000001cc       0x2a /tmp/ccDU37oh.o
+ .riscv.attributes
+                0x000001f6       0x2a /tmp/ccWMfynC.o
+ .riscv.attributes
+                0x00000220       0x2a /tmp/ccOdRWJZ.o
+ .riscv.attributes
+                0x0000024a       0x2a /tmp/ccPTnw4J.o
+ .riscv.attributes
+                0x00000274       0x2a /tmp/cccGjoKF.o
+ .riscv.attributes
+                0x0000029e       0x2a /tmp/cclC2roO.o
+ .riscv.attributes
+                0x000002c8       0x2a /tmp/ccyCfkWI.o
+ .riscv.attributes
+                0x000002f2       0x2a /tmp/ccCpn2YM.o
+ .riscv.attributes
+                0x0000031c       0x2a /tmp/ccureGKn.o
+ .riscv.attributes
+                0x00000346       0x2a /tmp/ccZrTrzC.o
+ .riscv.attributes
+                0x00000370       0x2a /tmp/ccWOuGJi.o
+ .riscv.attributes
+                0x0000039a       0x2a /tmp/cchgpn6f.o
+ .riscv.attributes
+                0x000003c4       0x2a /tmp/ccsKatft.o
+ .riscv.attributes
+                0x000003ee       0x2a /tmp/ccNpGohw.o
+ .riscv.attributes
+                0x00000418       0x2a /tmp/ccyK3vtJ.o
+ .riscv.attributes
+                0x00000442       0x2a /tmp/cchvsyCy.o
+ .riscv.attributes
+                0x0000046c       0x2a /tmp/ccr8ioUm.o
+ .riscv.attributes
+                0x00000496       0x2a /tmp/cc7h59fK.o
+ .riscv.attributes
+                0x000004c0       0x2a /tmp/ccOAo1yX.o
+ .riscv.attributes
+                0x000004ea       0x2a /tmp/ccerkdpV.o
+ .riscv.attributes
+                0x00000514       0x2a /tmp/cclT20QM.o
+ .riscv.attributes
+                0x0000053e       0x2a /tmp/ccqlVRy4.o
+
+.comment        0x00000000       0x19
+ .comment       0x00000000       0x19 /tmp/ccgmcdtl.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccAXSoj1.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cclhgJgj.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccmCJkdI.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccjZhjer.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccvJj0Kg.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccUNMndb.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cckhNi3w.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccf65Gjo.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccyeXxjd.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccDU37oh.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccWMfynC.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccOdRWJZ.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccPTnw4J.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cccGjoKF.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cclC2roO.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccyCfkWI.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccCpn2YM.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccureGKn.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccZrTrzC.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccWOuGJi.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cchgpn6f.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccsKatft.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccNpGohw.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccyK3vtJ.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cchvsyCy.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccr8ioUm.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cc7h59fK.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccOAo1yX.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccerkdpV.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/cclT20QM.o
+                                 0x1a (size before relaxing)
+ .comment       0x00000019        0x0 /tmp/ccqlVRy4.o
+                                 0x1a (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccgmcdtl.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccAXSoj1.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cclhgJgj.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccmCJkdI.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccjZhjer.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccvJj0Kg.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccUNMndb.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cckhNi3w.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccf65Gjo.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccyeXxjd.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccDU37oh.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccWMfynC.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccOdRWJZ.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccPTnw4J.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cccGjoKF.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cclC2roO.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccyCfkWI.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccCpn2YM.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccureGKn.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccZrTrzC.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccWOuGJi.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cchgpn6f.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccsKatft.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccNpGohw.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccyK3vtJ.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cchvsyCy.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccr8ioUm.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cc7h59fK.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccOAo1yX.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccerkdpV.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cclT20QM.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccqlVRy4.o
+
+Cross Reference Table
+
+Symbol                                            File
+MYSPI_Init                                        /tmp/cc7h59fK.o
+                                                  /tmp/ccOdRWJZ.o
+MYSPI_Start                                       /tmp/cc7h59fK.o
+                                                  /tmp/ccOdRWJZ.o
+MYSPI_Stop                                        /tmp/cc7h59fK.o
+                                                  /tmp/ccOdRWJZ.o
+MYSPI_SwapByte                                    /tmp/cc7h59fK.o
+                                                  /tmp/ccOdRWJZ.o
+__lshrdi3                                         /tmp/ccvJj0Kg.o
+__mulsi3                                          /tmp/ccjZhjer.o
+_ebss                                             /tmp/ccjVrrts.o
+_edata                                            /tmp/ccjVrrts.o
+_sbss                                             /tmp/ccjVrrts.o
+_sdata                                            /tmp/ccjVrrts.o
+_sidata                                           /tmp/ccjVrrts.o
+_stack_point                                      /tmp/ccjVrrts.o
+agencyshellRun                                    /tmp/ccureGKn.o
+chdir                                             /tmp/ccyCfkWI.o
+                                                  /tmp/ccCpn2YM.o
+create_shell_env_varible                          /tmp/ccyCfkWI.o
+                                                  /tmp/ccWMfynC.o
+createfile                                        /tmp/ccyCfkWI.o
+                                                  /tmp/ccCpn2YM.o
+delay_ms                                          /tmp/ccmCJkdI.o
+                                                  /tmp/ccqlVRy4.o
+                                                  /tmp/ccOAo1yX.o
+disk_initialize                                   /tmp/ccyK3vtJ.o
+                                                  /tmp/cchvsyCy.o
+disk_ioctl                                        /tmp/ccyK3vtJ.o
+                                                  /tmp/cchvsyCy.o
+disk_read                                         /tmp/ccyK3vtJ.o
+                                                  /tmp/cchvsyCy.o
+disk_status                                       /tmp/ccyK3vtJ.o
+                                                  /tmp/cchvsyCy.o
+disk_write                                        /tmp/ccyK3vtJ.o
+                                                  /tmp/cchvsyCy.o
+easy_print                                        /tmp/ccyCfkWI.o
+envChar                                           /tmp/ccyCfkWI.o
+                                                  /tmp/ccureGKn.o
+envFunc                                           /tmp/ccyCfkWI.o
+                                                  /tmp/ccureGKn.o
+envInt                                            /tmp/ccyCfkWI.o
+                                                  /tmp/ccureGKn.o
+envShort                                          /tmp/ccyCfkWI.o
+                                                  /tmp/ccureGKn.o
+envString                                         /tmp/ccyCfkWI.o
+                                                  /tmp/ccureGKn.o
+f_chdir                                           /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_chdrive                                         /tmp/cchvsyCy.o
+f_close                                           /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_closedir                                        /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_getcwd                                          /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_getfree                                         /tmp/cchvsyCy.o
+f_gets                                            /tmp/cchvsyCy.o
+f_lseek                                           /tmp/cchvsyCy.o
+f_mkdir                                           /tmp/cchvsyCy.o
+f_mkfs                                            /tmp/cchvsyCy.o
+                                                  /tmp/ccr8ioUm.o
+f_mount                                           /tmp/cchvsyCy.o
+                                                  /tmp/ccr8ioUm.o
+f_open                                            /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_opendir                                         /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_printf                                          /tmp/cchvsyCy.o
+f_putc                                            /tmp/cchvsyCy.o
+f_puts                                            /tmp/cchvsyCy.o
+f_read                                            /tmp/cchvsyCy.o
+f_readdir                                         /tmp/cchvsyCy.o
+                                                  /tmp/ccyCfkWI.o
+f_rename                                          /tmp/cchvsyCy.o
+f_stat                                            /tmp/cchvsyCy.o
+f_sync                                            /tmp/cchvsyCy.o
+f_truncate                                        /tmp/cchvsyCy.o
+f_unlink                                          /tmp/cchvsyCy.o
+f_write                                           /tmp/cchvsyCy.o
+ff_oem2uni                                        /tmp/ccsKatft.o
+                                                  /tmp/cchvsyCy.o
+ff_uni2oem                                        /tmp/ccsKatft.o
+                                                  /tmp/cchvsyCy.o
+ff_wtoupper                                       /tmp/ccsKatft.o
+                                                  /tmp/cchvsyCy.o
+fs_Flash                                          /tmp/ccr8ioUm.o
+getcwd                                            /tmp/ccyCfkWI.o
+                                                  /tmp/ccCpn2YM.o
+gpio_hal_get_level                                /tmp/ccDU37oh.o
+                                                  /tmp/cc7h59fK.o
+gpio_hal_input_enable                             /tmp/ccDU37oh.o
+                                                  /tmp/cc7h59fK.o
+gpio_hal_output_enable                            /tmp/ccDU37oh.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+                                                  /tmp/cc7h59fK.o
+gpio_hal_read_update                              /tmp/ccDU37oh.o
+                                                  /tmp/cc7h59fK.o
+gpio_hal_set_fcfg                                 /tmp/ccDU37oh.o
+gpio_hal_set_level                                /tmp/ccDU37oh.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+                                                  /tmp/cc7h59fK.o
+gpio_hal_set_mux                                  /tmp/ccDU37oh.o
+gpio_hal_write_update                             /tmp/ccDU37oh.o
+                                                  /tmp/cc7h59fK.o
+hal_delay_ms                                      /tmp/ccmCJkdI.o
+                                                  /tmp/cclT20QM.o
+hal_delay_s                                       /tmp/ccmCJkdI.o
+hal_delay_us                                      /tmp/ccmCJkdI.o
+                                                  /tmp/ccOdRWJZ.o
+hal_get_sys_tick                                  /tmp/ccmCJkdI.o
+hal_hp_uart_config                                /tmp/ccAXSoj1.o
+hal_hp_uart_init                                  /tmp/ccAXSoj1.o
+                                                  /tmp/ccWMfynC.o
+hal_hp_uart_putstr                                /tmp/ccAXSoj1.o
+                                                  /tmp/ccCpn2YM.o
+                                                  /tmp/ccyCfkWI.o
+hal_hp_uart_recv                                  /tmp/ccAXSoj1.o
+                                                  /tmp/ccyCfkWI.o
+hal_hp_uart_recv_str                              /tmp/ccAXSoj1.o
+hal_hp_uart_send                                  /tmp/ccAXSoj1.o
+                                                  /tmp/ccyCfkWI.o
+hal_i2c_deinit                                    /tmp/ccyeXxjd.o
+hal_i2c_init                                      /tmp/ccyeXxjd.o
+hal_i2c_read_nbyte                                /tmp/ccyeXxjd.o
+                                                  /tmp/ccqlVRy4.o
+                                                  /tmp/ccerkdpV.o
+hal_i2c_write_nbyte                               /tmp/ccyeXxjd.o
+                                                  /tmp/ccqlVRy4.o
+                                                  /tmp/ccerkdpV.o
+hal_qspi_deinit                                   /tmp/ccf65Gjo.o
+hal_qspi_init                                     /tmp/ccf65Gjo.o
+hal_qspi_write_16                                 /tmp/ccf65Gjo.o
+hal_qspi_write_16_cs                              /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_qspi_write_32                                 /tmp/ccf65Gjo.o
+hal_qspi_write_32_cs                              /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_qspi_write_32x16                              /tmp/ccf65Gjo.o
+hal_qspi_write_32x16_cs                           /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_qspi_write_32x2                               /tmp/ccf65Gjo.o
+hal_qspi_write_32x2_cs                            /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_qspi_write_32x32                              /tmp/ccf65Gjo.o
+hal_qspi_write_32x32_cs                           /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_qspi_write_32x8                               /tmp/ccf65Gjo.o
+hal_qspi_write_32x8_cs                            /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_qspi_write_8                                  /tmp/ccf65Gjo.o
+hal_qspi_write_8_cs                               /tmp/ccf65Gjo.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccOAo1yX.o
+hal_sys_putchar                                   /tmp/cckhNi3w.o
+                                                  /tmp/ccUNMndb.o
+hal_sys_putstr                                    /tmp/cckhNi3w.o
+hal_sys_tick_init                                 /tmp/ccmCJkdI.o
+hal_sys_uart_init                                 /tmp/cckhNi3w.o
+                                                  /tmp/ccWMfynC.o
+listdir                                           /tmp/ccyCfkWI.o
+                                                  /tmp/ccCpn2YM.o
+load_filesystem                                   /tmp/ccr8ioUm.o
+                                                  /tmp/ccCpn2YM.o
+load_shell                                        /tmp/ccCpn2YM.o
+                                                  /tmp/ccWMfynC.o
+main                                              /tmp/ccWMfynC.o
+                                                  /tmp/ccjVrrts.o
+memcmp                                            /tmp/ccgmcdtl.o
+                                                  /tmp/cchvsyCy.o
+memcpy                                            /tmp/ccgmcdtl.o
+                                                  /tmp/ccr8ioUm.o
+                                                  /tmp/cchvsyCy.o
+                                                  /tmp/ccWOuGJi.o
+                                                  /tmp/ccZrTrzC.o
+                                                  /tmp/ccPTnw4J.o
+memmove                                           /tmp/ccgmcdtl.o
+memset                                            /tmp/ccgmcdtl.o
+                                                  /tmp/cchvsyCy.o
+                                                  /tmp/ccCpn2YM.o
+                                                  /tmp/cclC2roO.o
+                                                  /tmp/cccGjoKF.o
+pairedChars                                       /tmp/ccZrTrzC.o
+pcf8563_init                                      /tmp/ccerkdpV.o
+pcf8563_read_info                                 /tmp/ccerkdpV.o
+pcf8563_write_info                                /tmp/ccerkdpV.o
+printf                                            /tmp/ccUNMndb.o
+                                                  /tmp/cclT20QM.o
+                                                  /tmp/ccr8ioUm.o
+                                                  /tmp/cchvsyCy.o
+                                                  /tmp/ccyK3vtJ.o
+                                                  /tmp/ccCpn2YM.o
+                                                  /tmp/ccyCfkWI.o
+                                                  /tmp/cclC2roO.o
+                                                  /tmp/ccOdRWJZ.o
+                                                  /tmp/ccWMfynC.o
+                                                  /tmp/ccDU37oh.o
+pwm_hal_disable                                   /tmp/cclhgJgj.o
+pwm_hal_enable                                    /tmp/cclhgJgj.o
+pwm_hal_init                                      /tmp/cclhgJgj.o
+pwm_hal_set_compare                               /tmp/cclhgJgj.o
+res_Flash                                         /tmp/ccr8ioUm.o
+sfud_chip_erase                                   /tmp/ccPTnw4J.o
+sfud_device_init                                  /tmp/ccPTnw4J.o
+sfud_erase                                        /tmp/ccPTnw4J.o
+sfud_erase_write                                  /tmp/ccPTnw4J.o
+                                                  /tmp/ccyK3vtJ.o
+sfud_get_device                                   /tmp/ccPTnw4J.o
+sfud_get_device_num                               /tmp/ccPTnw4J.o
+sfud_get_device_table                             /tmp/ccPTnw4J.o
+                                                  /tmp/ccyK3vtJ.o
+sfud_init                                         /tmp/ccPTnw4J.o
+                                                  /tmp/ccyK3vtJ.o
+sfud_log_debug                                    /tmp/ccOdRWJZ.o
+                                                  /tmp/cccGjoKF.o
+                                                  /tmp/ccPTnw4J.o
+sfud_log_info                                     /tmp/ccOdRWJZ.o
+                                                  /tmp/cccGjoKF.o
+                                                  /tmp/ccPTnw4J.o
+sfud_read                                         /tmp/ccPTnw4J.o
+                                                  /tmp/ccyK3vtJ.o
+sfud_read_sfdp                                    /tmp/cccGjoKF.o
+                                                  /tmp/ccPTnw4J.o
+sfud_read_status                                  /tmp/ccPTnw4J.o
+                                                  /tmp/ccyK3vtJ.o
+sfud_sfdp_get_suitable_eraser                     /tmp/cccGjoKF.o
+                                                  /tmp/ccPTnw4J.o
+sfud_spi_port_init                                /tmp/ccOdRWJZ.o
+                                                  /tmp/ccPTnw4J.o
+sfud_write                                        /tmp/ccPTnw4J.o
+sfud_write_status                                 /tmp/ccPTnw4J.o
+sgp30_get_baseline                                /tmp/ccqlVRy4.o
+sgp30_init_air_quality                            /tmp/ccqlVRy4.o
+sgp30_measure_air_quality                         /tmp/ccqlVRy4.o
+sgp30_measure_test                                /tmp/ccqlVRy4.o
+sgp30_read_feature_set                            /tmp/ccqlVRy4.o
+sgp30_read_serial_id                              /tmp/ccqlVRy4.o
+sgp30_set_baseline                                /tmp/ccqlVRy4.o
+sgp30_set_humidity                                /tmp/ccqlVRy4.o
+shellBackspace                                    /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellCD                                           /tmp/cchgpn6f.o
+                                                  /tmp/ccureGKn.o
+shellCheckPermission                              /tmp/ccZrTrzC.o
+shellClear                                        /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellClearCommandLine                             /tmp/ccZrTrzC.o
+shellCmds                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellCommandCount                                 /tmp/ccureGKn.o
+                                                  /tmp/ccZrTrzC.o
+shellCommandList                                  /tmp/ccureGKn.o
+                                                  /tmp/ccZrTrzC.o
+shellCompanionAdd                                 /tmp/ccWOuGJi.o
+                                                  /tmp/ccCpn2YM.o
+shellCompanionDel                                 /tmp/ccWOuGJi.o
+shellCompanionGet                                 /tmp/ccWOuGJi.o
+                                                  /tmp/cchgpn6f.o
+shellDelete                                       /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellDeleteByte                                   /tmp/ccZrTrzC.o
+shellDeleteCommandLine                            /tmp/ccZrTrzC.o
+shellDown                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellEnter                                        /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellExec                                         /tmp/ccZrTrzC.o
+shellExecute                                      /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellExtParsePara                                 /tmp/cclC2roO.o
+                                                  /tmp/ccZrTrzC.o
+shellExtRun                                       /tmp/cclC2roO.o
+                                                  /tmp/ccZrTrzC.o
+shellFsInit                                       /tmp/cchgpn6f.o
+                                                  /tmp/ccCpn2YM.o
+shellGetCurrent                                   /tmp/ccZrTrzC.o
+                                                  /tmp/cchgpn6f.o
+                                                  /tmp/ccureGKn.o
+shellGetVarValue                                  /tmp/ccZrTrzC.o
+                                                  /tmp/cclC2roO.o
+shellHandler                                      /tmp/ccZrTrzC.o
+shellHelp                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellInit                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccCpn2YM.o
+shellInsertByte                                   /tmp/ccZrTrzC.o
+shellKeys                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellLS                                           /tmp/cchgpn6f.o
+                                                  /tmp/ccureGKn.o
+shellLeft                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellListAll                                      /tmp/ccZrTrzC.o
+shellListCommand                                  /tmp/ccZrTrzC.o
+shellListItem                                     /tmp/ccZrTrzC.o
+shellListKey                                      /tmp/ccZrTrzC.o
+shellListUser                                     /tmp/ccZrTrzC.o
+shellListVar                                      /tmp/ccZrTrzC.o
+shellNormalInput                                  /tmp/ccZrTrzC.o
+shellPrint                                        /tmp/ccZrTrzC.o
+shellRead                                         /tmp/ccyCfkWI.o
+                                                  /tmp/ccCpn2YM.o
+shellRemove                                       /tmp/ccZrTrzC.o
+shellRight                                        /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellRun                                          /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellRunCommand                                   /tmp/ccZrTrzC.o
+shellSeekCommand                                  /tmp/ccZrTrzC.o
+                                                  /tmp/cclC2roO.o
+shellSetUser                                      /tmp/ccZrTrzC.o
+shellSetVar                                       /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellSetVarValue                                  /tmp/ccZrTrzC.o
+shellSplit                                        /tmp/ccZrTrzC.o
+shellTOUCH                                        /tmp/cchgpn6f.o
+                                                  /tmp/ccureGKn.o
+shellTab                                          /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellTask                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccCpn2YM.o
+shellToDec                                        /tmp/ccZrTrzC.o
+shellToHex                                        /tmp/ccZrTrzC.o
+shellUp                                           /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellUsers                                        /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellVars                                         /tmp/ccZrTrzC.o
+                                                  /tmp/ccureGKn.o
+shellWrite                                        /tmp/ccyCfkWI.o
+                                                  /tmp/ccCpn2YM.o
+shellWriteString                                  /tmp/ccZrTrzC.o
+                                                  /tmp/cchgpn6f.o
+shellfs                                           /tmp/ccWOuGJi.o
+snprintf                                          /tmp/ccUNMndb.o
+                                                  /tmp/ccyCfkWI.o
+st7735_addr_set                                   /tmp/cclT20QM.o
+st7735_fill                                       /tmp/cclT20QM.o
+st7735_fill_img                                   /tmp/cclT20QM.o
+st7735_init                                       /tmp/cclT20QM.o
+st7735_wr_cmd                                     /tmp/cclT20QM.o
+st7735_wr_data16                                  /tmp/cclT20QM.o
+st7735_wr_data32                                  /tmp/cclT20QM.o
+st7735_wr_data32x16                               /tmp/cclT20QM.o
+st7735_wr_data32x2                                /tmp/cclT20QM.o
+st7735_wr_data32x32                               /tmp/cclT20QM.o
+st7735_wr_data32x8                                /tmp/cclT20QM.o
+st7735_wr_data8                                   /tmp/cclT20QM.o
+st7789_addr_set                                   /tmp/ccOAo1yX.o
+st7789_fill                                       /tmp/ccOAo1yX.o
+st7789_fill_img                                   /tmp/ccOAo1yX.o
+st7789_init                                       /tmp/ccOAo1yX.o
+st7789_wr_cmd                                     /tmp/ccOAo1yX.o
+st7789_wr_data16                                  /tmp/ccOAo1yX.o
+st7789_wr_data32                                  /tmp/ccOAo1yX.o
+st7789_wr_data32x16                               /tmp/ccOAo1yX.o
+st7789_wr_data32x2                                /tmp/ccOAo1yX.o
+st7789_wr_data32x32                               /tmp/ccOAo1yX.o
+st7789_wr_data32x8                                /tmp/ccOAo1yX.o
+st7789_wr_data8                                   /tmp/ccOAo1yX.o
+strchr                                            /tmp/ccgmcdtl.o
+                                                  /tmp/cchvsyCy.o
+strcmp                                            /tmp/ccgmcdtl.o
+                                                  /tmp/ccZrTrzC.o
+strcpy                                            /tmp/ccgmcdtl.o
+                                                  /tmp/ccyCfkWI.o
+strlen                                            /tmp/ccgmcdtl.o
+                                                  /tmp/ccZrTrzC.o
+                                                  /tmp/ccyCfkWI.o
+strncmp                                           /tmp/ccgmcdtl.o
+                                                  /tmp/ccZrTrzC.o
+strncpy                                           /tmp/ccgmcdtl.o
+vprintf                                           /tmp/ccUNMndb.o
+                                                  /tmp/ccOdRWJZ.o
+vsnprintf                                         /tmp/ccUNMndb.o
+                                                  /tmp/ccZrTrzC.o
+work_buf                                          /tmp/ccr8ioUm.o
